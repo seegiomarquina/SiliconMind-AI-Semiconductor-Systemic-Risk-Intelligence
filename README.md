@@ -2,7 +2,7 @@
 
 ### Semiconductor Supply Chain Intelligence & Systemic Risk Engineering
 
-**Day 50 | Continuous Data Science and Algorithmic Engineering**
+
 
 ## Overview
 
@@ -123,3 +123,5 @@ Company-level dependencies, operational parameters, investment costs and market 
 **Aditya Dhage**
 
 Data Science 
+
+Unleash The Unlimit
